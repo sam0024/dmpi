@@ -53,78 +53,27 @@ body {
     color: #76667E;
 }
 
-.menu {
-    background: #B58ABF;
-    text-align: center;
-}
-
-.menu > ul {
+.menu ul {
     list-style: none;
 }
 
-.menu > ul > li {
+.menu ul li {
     display: inline-block;
     padding: 12px 15px;
-    position: relative;
 }
 
-.menu a {
+.menu ul li a {
     text-decoration: none;
-    color: white;
+    color: #65556F;
     font-size: 16px;
     font-weight: bold;
+    transition: 0.3s;
 }
 
-.menu > ul > li:hover {
-    background: #D58BA9;
-}
-
-/* GALLERY DROPDOWN */
-.menu > ul > li.gallery_dropdown {
-    position: relative;
-}
-
-/* Hide submenu by default */
-.menu ul li .gallery_submenu {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    width: 170px;
-    background: #F3E8F7;
-    border-radius: 10px;
-    box-shadow: 0 5px 15px #00000020;
-    list-style: none;
-    padding: 5px 0;
-    z-index: 1000;
-}
-
-/* Make submenu vertical */
-.menu ul li .gallery_submenu li {
-    display: block !important;
-    width: 100%;
-    padding: 0 !important;
-}
-
-/* Submenu links */
-.menu ul li .gallery_submenu li a {
-    display: block;
-    padding: 12px 18px;
-    font-size: 14px;
-    width: 100%;
-    color: #68466F;
-    text-align: left;
-}
-
-/* Dropdown hover effect */
-.menu ul li .gallery_submenu li a:hover {
-    background: #E9D8EF;
+.menu ul li a:hover {
     color: #D58BA9;
 }
 
-/* Show dropdown on Gallery hover */
-.menu ul li.gallery_dropdown:hover > .gallery_submenu {
-    display: block;
 #home {
     min-height: 550px;
     background: #FFF0F1;
