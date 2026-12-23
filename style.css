@@ -57,13 +57,13 @@ body {
     color: #76667E;
 }
 
-/* Navigation Menu */
+/* Main Navigation */
 
-.menu ul {
+.menu > ul {
     list-style: none;
 }
 
-.menu ul li {
+.menu > ul > li {
     display: inline-block;
     padding: 12px 15px;
     position: relative;
@@ -81,9 +81,9 @@ body {
     color: #D58BA9;
 }
 
-/* Gallery Dropdown Submenu */
+/* Gallery Submenu */
 
-.menu ul li .submenu {
+.gallery_submenu {
     display: none;
     position: absolute;
     top: 100%;
@@ -92,29 +92,32 @@ body {
     background: #F3E8F7;
     border-radius: 10px;
     box-shadow: 0 5px 15px #00000020;
-    z-index: 1000;
+    list-style: none;
     padding: 5px 0;
+    z-index: 1000;
 }
 
-.menu ul li .submenu li {
+/* Submenu Items */
+
+.gallery_submenu li {
     display: block;
     padding: 0;
 }
 
-.menu ul li .submenu li a {
+.gallery_submenu li a {
     display: block;
     padding: 12px 18px;
     font-size: 14px;
 }
 
-.menu ul li .submenu li a:hover {
+.gallery_submenu li a:hover {
     background: #E9D8EF;
     color: #D58BA9;
 }
 
-/* Show Submenu on Hover */
+/* Show submenu when hovering Gallery */
 
-.menu ul li.dropdown:hover .submenu {
+.gallery_dropdown:hover > .gallery_submenu {
     display: block;
 }
 
@@ -449,7 +452,7 @@ body {
         gap: 15px;
     }
 
-    .menu ul li {
+    .menu > ul > li {
         padding: 10px 8px;
     }
 
