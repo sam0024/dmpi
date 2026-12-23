@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -7,97 +8,134 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="wrapper">
-        <!-- Header Section -->
-        <header id="header_area">
-            <div class="logo">
-                <img src="img/logo.jpg" alt="DMPI Logo">
-                <div>
-                    <h2>DMPI</h2>
-                    <p>Dhaka Mohila Polytechnic Institute</p>
+
+<div id="wrapper">
+
+    <!-- Header Section -->
+    <header id="header_area">
+
+        <div class="logo">
+            <img src="img/logo.jpg" alt="DMPI Logo">
+            <div>
+                <h2>DMPI</h2>
+                <p>Dhaka Mohila Polytechnic Institute</p>
+            </div>
+        </div>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html#home">Home</a></li>
+                <li><a href="index.html#about">About</a></li>
+
+                <!-- Gallery Dropdown -->
+                <li class="dropdown">
+                    <a href="index.html#gallery">Gallery ▾</a>
+
+                    <ul class="submenu">
+                        <li><a href="index.html#campus">Campus</a></li>
+                        <li><a href="index.html#classroom">Classroom</a></li>
+                        <li><a href="index.html#students">Students</a></li>
+                        <li><a href="index.html#memories">Memories</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- Contact Section -->
+    <section id="contact">
+
+        <div class="section_heading">
+            <span>GET IN TOUCH</span>
+            <h2>Contact Us ♡</h2>
+            <p>We would love to hear from you!</p>
+        </div>
+
+        <div class="contact_container">
+
+            <div class="contact_info">
+
+                <h2>Let's Connect!</h2>
+
+                <p>
+                    Have a question or want to know more
+                    about our college? Feel free to contact us.
+                </p>
+
+                <div class="info_item">
+                    <h3>📍 Address</h3>
+                    <p>Dhaka, Bangladesh</p>
                 </div>
-            </div>
-            <nav class="menu">
-                <ul>
-                    <li><a href="index.html#home">Home</a></li>
-                    <li><a href="index.html#about">About</a></li>
-                    <li><a href="index.html#gallery">Gallery</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </nav>
-        </header>
 
-        <!-- Contact Section -->
-        <section id="contact">
-            <div class="section_heading">
-                <span>GET IN TOUCH</span>
-                <h2>Contact Us ♡</h2>
-                <p>We would love to hear from you!</p>
-            </div>
-            <div class="contact_container">
-                <div class="contact_info">
-                    <h2>Let's Connect!</h2>
-                    <p>
-                        Have a question or want to know more
-                        about our college? Feel free to contact us.
-                    </p>
-                    <div class="info_item">
-                        <h3>📍 Address</h3>
-                        <p>Dhaka, Bangladesh</p>
-                    </div>
-                    <div class="info_item">
-                        <h3>✉ Email</h3>
-                        <p>dmpigov001@gmail.com</p>
-                    </div>
-                    <div class="info_item">
-                        <h3>☎ Phone</h3>
-                        <p>+880 1946-475184</p>
-                    </div>
+                <div class="info_item">
+                    <h3>✉ Email</h3>
+                    <p>dmpigov001@gmail.com</p>
                 </div>
 
-                <!-- Contact Form -->
-                <div class="contact_form">
-                    <h2>Send Us a Message</h2>
-                    <form action="#" method="post">
-
-                        <label for="name">Your Name</label>
-                        <input type="text" id="name"
-                        name="name" placeholder="Enter your name" required>
-
-                        <label for="email">Your Email</label>
-                        <input type="email" id="email"
-                        name="email" placeholder="Enter your email" required>
-
-                        <label for="subject">Subject</label>
-                        <input type="text" id="subject"
-                        name="subject" placeholder="Enter subject">
-
-                        <label for="message">Your Message</label>
-                        <textarea id="message" name="message"
-                        rows="5" placeholder="Write your message here..."
-                        required></textarea>
-
-                        <button type="submit">Send Message ♡</button>
-                    </form>
+                <div class="info_item">
+                    <h3>☎ Phone</h3>
+                    <p>+880 1946-475184</p>
                 </div>
-            </div>
-        </section>
 
-        <!-- Footer -->
-        <footer id="footer_area">
-            <h2>DMPI ♡</h2>
-            <p>Dhaka Mohila Polytechnic Institute</p>
-            <p>Learning Today, Leading Tomorrow.</p>
-            <div class="footer_menu">
-                <a href="index.html#home">Home</a>
-                <a href="index.html#about">About</a>
-                <a href="index.html#gallery">Gallery</a>
-                <a href="contact.html">Contact</a>
             </div>
-            <p class="copyright">
-                © 2026 DMPI. All Rights Reserved.
-            </p>
-        </footer>
-    </div>
+
+            <!-- Contact Form -->
+            <div class="contact_form">
+
+                <h2>Send Us a Message</h2>
+
+                <form action="#" method="post">
+
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name"
+                    name="name" placeholder="Enter your name" required>
+
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email"
+                    name="email" placeholder="Enter your email" required>
+
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject"
+                    name="subject" placeholder="Enter subject">
+
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message"
+                    rows="5" placeholder="Write your message here..."
+                    required></textarea>
+
+                    <button type="submit">Send Message ♡</button>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer_area">
+
+        <h2>DMPI ♡</h2>
+
+        <p>Dhaka Mohila Polytechnic Institute</p>
+        <p>Learning Today, Leading Tomorrow.</p>
+
+        <div class="footer_menu">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#gallery">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 DMPI. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</div>
+
 </body>
 </html>
